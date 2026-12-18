@@ -1,0 +1,53 @@
+# Jupyter Book 2 (MyST) configuration
+# See https://jupyterbook.org and https://mystmd.org/guide/frontmatter
+version: 1
+
+# Branding
+extends:
+  # choose between c3s.yml, cams.yml, and ecmwf.yml (see the jupyterbook-submodule-template)
+  - branding/c3s.yml
+
+project:
+  title: C3S Satellite-Observations (ECV) - Hydrology and Cryosphere Tutorial
+  license: Apache-2.0
+  open_access: true
+  exclude:
+    - developer/*
+    - README.md
+    - img/README.md
+  github: ecmwf-training/c3s-training-submodule-sat-obs-hydro-cryo
+  thebe:
+    binder:
+      repo: ecmwf-training/c3s-training-submodule-sat-obs-hydro-cryo
+      provider: github
+      url: https://mybinder.org
+      ref: develop
+  exports:
+    - format: pdf
+      template: plain_latex_book
+      output: exports/book.pdf
+  toc:
+    - file: intro.md
+    # Surface Water
+    - file: soil-moisture-anomalies.ipynb
+      title: Soil Moisture Anomaly Analysis
+    - file: lake-water-level.ipynb
+      title: Lake Water Level Timeseries
+    - file: lake-surface-water-temperature.ipynb
+      title: Lake Surface Water Temperature Analysis
+    # Ice Sheets
+    - file: ice-sheet-surface-elevation.ipynb
+      title: Ice Sheet Surface Elevation
+    - file: ice-sheet-velocity.ipynb
+      title: Ice Sheet Velocity
+    - file: ice-sheet-mass-balance.ipynb
+      title: Ice Sheet Mass Balance
+    - file: glacier-mass-change.ipynb
+      title: Glacier Mass Change
+    - file: glacier-area.ipynb
+      title: Glacier Area
+
+site:
+  template: book-theme
+  options:
+    folders: true

@@ -1,0 +1,12 @@
+# List here the dependencies required for the notebooks to run.
+cdsapi>=0.7.2
+numpy
+pandas
+xarray
+netCDF4
+dask
+matplotlib
+cartopy
+geopandas
+pyogrio
+jupyter
