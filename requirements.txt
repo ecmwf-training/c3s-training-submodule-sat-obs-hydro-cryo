@@ -1,5 +1,7 @@
 # List here the dependencies required for the notebooks to run.
 cdsapi>=0.7.2
+earthkit-data
+earthkit-plots
 numpy
 pandas
 xarray
