@@ -168,3 +168,8 @@ cython_debug/
 
 _build/
 data_dir/
+# Local QA tools clone (see Makefile / make qa-install)
+.qa-tools/
+
+# Jupyter Book PDF exports
+exports/
