@@ -1,0 +1,2 @@
+2026-12-18 - ice-sheet-surface-elevation: updated to pass the Notebook QA checks (title and "Last updated" date in the first cell, logo supplied by the theme, long code cells split into smaller steps, broken links updated, figure sources added)
+2026-12-18 - ice-sheet-surface-elevation: revised notebook from COPCO-1695 merged onto the ECMWF template, with time series of cumulative elevation change at selected locations; grid cells now selected on grounded ice using distances on the polar stereographic grid (ECV-1338)
